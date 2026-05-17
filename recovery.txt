@@ -1,0 +1,5 @@
+@echo off
+echo Resetting Network Interface...
+netsh interface set interface "Wi-Fi" admin=enabled
+echo Wi-Fi Restored.
+
